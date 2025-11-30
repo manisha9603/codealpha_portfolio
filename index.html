@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manisha Saini — 3D Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js CDN -->
+  <script src="https://unpkg.com/three@0.154.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.154.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+  <!-- 3D background canvas -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Page content -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="logo" src="/mnt/data/d7becf25-48bc-4022-ad25-63015e4da2b3.png" alt="Manisha" />
+        <div class="brand-text">
+          <h1>Manisha Saini</h1>
+          <p class="role">Frontend Developer · React · C++</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-left glass">
+          <h2>Hello, I'm <span class="accent">Manisha</span></h2>
+          <p class="lead">
+            2nd-year B.Tech CSE • Frontend Developer (React.js, JavaScript, HTML, CSS) • C++ & DSA enthusiast.
+            I build fast, accessible, and responsive UIs.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn-primary" href="#projects">View Projects</a>
+            <a class="btn-outline" href="mailto:tashirdmanisha@gmail.com">Contact</a>
+          </div>
+
+          <ul class="hero-meta">
+            <li><strong>Email</strong><br><a href="mailto:tashirdmanisha@gmail.com">tashirdmanisha@gmail.com</a></li>
+            <li><strong>Location</strong><br>Panipat, Haryana, India</li>
+            <li><strong>GitHub</strong><br><a href="https://github.com/manisha9603" target="_blank">manisha9603</a></li>
+          </ul>
+        </div>
+
+        <!-- 3D glass card with tilt -->
+        <aside class="hero-right">
+          <div class="card-3d glass" id="profileCard" data-tilt>
+            <div class="card-inner">
+              <div class="avatar-wrap">
+                <img src="pic.jpg" alt="Manisha" class="avatar">
+              </div>
+              <h3>Manisha Saini</h3>
+              <p class="small">Frontend · React · C++</p>
+              <div class="kpis">
+                <div><strong>200+</strong><span>DSA solved</span></div>
+                <div><strong>4+</strong><span>React projects</span></div>
+              </div>
+              <div class="socials">
+                <a href="https://www.linkedin.com/in/manisha-saini-596" target="_blank">LinkedIn</a>
+                <a href="https://github.com/manisha9603" target="_blank">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">React.js</div>
+          <div class="skill">JavaScript (ES6+)</div>
+          <div class="skill">HTML5 & CSS3</div>
+          <div class="skill">Responsive Design</div>
+          <div class="skill">C++ & DSA</div>
+          <div class="skill">API Integration</div>
+          <div class="skill">Git & GitHub</div>
+          <div class="skill">Material-UI / Bootstrap</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project tilt" data-tilt>
+            <div class="proj-media" style="background-image:url('https://picsum.photos/id/1015/900/500')"></div>
+            <div class="proj-body">
+              <h3>To-Do List App</h3>
+              <p>React + localStorage — add/edit/delete tasks.</p>
+            </div>
+          </article>
+
+          <article class="project tilt" data-tilt>
+            <div class="proj-media" style="background-image:url('https://picsum.photos/id/1016/900/500')"></div>
+            <div class="proj-body">
+              <h3>Movie Search App</h3>
+              <p>API-driven UI with search & filter.</p>
+            </div>
+          </article>
+
+          <article class="project tilt" data-tilt>
+            <div class="proj-media" style="background-image:url('https://picsum.photos/id/1020/900/500')"></div>
+            <div class="proj-body">
+              <h3>User Fetch App</h3>
+              <p>Pagination & sorting UI for user data.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section alt">
+      <div class="container narrow">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h4>Geeta Technical Hub — Summer Intern</h4>
+            <span class="date">June 2025 - Present</span>
+            <ul>
+              <li>Solved 200+ DSA problems and mentored juniors.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <h4>Coding Blocks — Intern (2 months)</h4>
+            <span class="date">Internship</span>
+            <ul>
+              <li>Built React frontends and helped juniors.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:tashirdmanisha@gmail.com">tashirdmanisha@gmail.com</a></p>
+        <div class="contact-actions">
+          <a class="btn-primary" href="mailto:tashirdmanisha@gmail.com">Email Me</a>
+          <a class="btn-outline" href="https://github.com/manisha9603" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Manisha Saini — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
